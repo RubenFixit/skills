@@ -7,6 +7,16 @@
   },
   "plugins": [
     {
+      "name": "cosmos-v4",
+      "description": "Conventions and pitfalls for Ball Aerospace COSMOS v4 Ruby scripts, Script Runner, Test Runner, and command and telemetry definitions.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/cosmos-v4"
+      ],
+      "homepage": "https://github.com/RubenFixit/skills"
+    },
+    {
       "name": "markdown-line-wrapping",
       "description": "Stops hard-wrap behavior in Markdown files, keeping each paragraph and list item on one source line.",
       "source": "./",

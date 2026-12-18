@@ -6,6 +6,7 @@ Agent skills by RubenFixit. Each skill is a folder under `skills/` with a `SKILL
 
 | Skill | Description |
 |---|---|
+| [cosmos-v4](skills/cosmos-v4/SKILL.md) | Conventions and pitfalls for Ball Aerospace COSMOS v4 Ruby scripts, Script Runner, Test Runner, and command and telemetry definitions. |
 | [markdown-line-wrapping](skills/markdown-line-wrapping/SKILL.md) | Stops hard-wrap behavior in Markdown files, keeping each paragraph and list item on one source line. |
 
 ## Install
